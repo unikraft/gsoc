@@ -32,6 +32,12 @@ It's also where you will post your work (if you are going to be accepted as a co
 * The last piece of the puzzle is the `work-product-template.md` file.
 It contains the skeleton that accepted contributors use for their final submission.
 
+## Scope of repositories for GSoC
+
+Given maintainer load, we cannot commit to the review and integration of community contributions (pull requests) to the [main `unikraft/unikraft` repository](https://github.com/unikraft/unikraft).
+
+We ask students, hobbysts, GSoC participants or newcomer community contributors who want to get involved in Unikraft to look into the other repositories: [`catalog`](https://github.com/unikraft/catalog), [`catalog-core`](https://github.com/unikraft/catalog-core), [`kraftkit`](https://github.com/unikraft/kraftkit) or [library repositories](https://github.com/search?q=topic%3Alibrary+org%3Aunikraft&type=Repositories).
+
 ## Best practices
 
 First and foremost, read the `README.md` file for the year you are applying in.

@@ -2,14 +2,25 @@
 
 ## I want to know more about Unikraft. Where should I start?
 
-A good place to start is the [documentation website](https://unikraft.org/).
-You can also check out Unikraft's [`docs`](https://github.com/unikraft/docs) repo and build your own version of the site using the information from the [`README.md`](https://github.com/unikraft/docs#readme).
+As newcomers to the Unikraft ecosystem, we suggest you start with our guides, in order, and then proceed from that:
 
-We also recommend taking a look into the [Unikraft Summer of Code sessions](https://unikraft.org/community/hackathons/usoc22/).
-If you fancy some live demos, check out [Unikraft's Youtube channel](https://www.youtube.com/channel/UCP2-A06KLk0_qgGtKAla65A).
+* [Using the Application Catalog](https://unikraft.org/guides/using-the-app-catalog)
+* [Behind the Scenes with the Application Catalog](https://unikraft.org/guides/catalog-behind-the-scenes)
+* [Using Firecracker in the Application Catalog](https://unikraft.org/guides/catalog-using-firecracker)
+* [Adding Applications to the Catalog](https://unikraft.org/docs/contributing/adding-to-the-app-catalog)
 
-You can even reach out to community members on [discord](https://discord.com/invite/RG5ZQGKxyW).
+See the [contributing guides](https://unikraft.org/docs/contributing).
+
+Also take a look and build, run and test as many applications in the [`catalog-core` repository](https://github.com/unikraft/catalog-core) as possible.
+
+We strongly recommend you reached out to community members on [Discord](https://discord.com/invite/RG5ZQGKxyW).
 There you can discuss your doubts as well as ask questions; the community is always ready and willing to help.
+
+## What repositories are in the scope of GSoC?
+
+Given maintainer load, we cannot commit to the review and integration of community contributions (pull requests) to the [main `unikraft/unikraft` repository](https://github.com/unikraft/unikraft).
+
+We ask students, hobbysts, GSoC participants or newcomer community contributors who want to get involved in Unikraft to look into the other repositories: [`catalog`](https://github.com/unikraft/catalog), [`catalog-core`](https://github.com/unikraft/catalog-core), [`kraftkit`](https://github.com/unikraft/kraftkit) or [library repositories](https://github.com/search?q=topic%3Alibrary+org%3Aunikraft&type=Repositories).
 
 ## What to expect from mentors during GSoC?
 
@@ -37,8 +48,7 @@ Shy to even attend? Read the [meeting notes](https://github.com/unikraft/meeting
 
 Theoretically, you can apply without making a contribution, however, we believe that having even a small contribution proves that you are, indeed, not only ready, but willing to contribute to open source code.
 
-For ideas, visit the issue page for [core Unikraft](https://github.com/unikraft/unikraft/issues) and external libraries, such as [newlib](https://github.com/unikraft/lib-newlib/issues), [lwip](https://github.com/unikraft/lib-lwip/issues), or [musl](https://github.com/unikraft/lib-musl/issues).
-We've marked some items with the `good first issue` and `kind/hackathon` labels to make things easier for you.
+Look into the community repositories: [`catalog`](https://github.com/unikraft/catalog), [`catalog-core`](https://github.com/unikraft/catalog-core), [`kraftkit`](https://github.com/unikraft/kraftkit) or [library repositories](https://github.com/search?q=topic%3Alibrary+org%3Aunikraft&type=Repositories).
 
 Take a look into the [docs repository](https://github.com/unikraft/docs/issues) as well, there's always work to be done when documenting a project of Unikraft's size.
 
